@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      display: grid;
+      grid-template-areas:
+        "header header header"
+        "nav main aside"
+        "footer footer footer";
+      grid-template-columns: 1fr 2fr 1fr;
+      grid-template-rows: auto 1fr auto;
+      min-height: 100vh;
+    }
+
+    header {
+      grid-area: header;
+      background: #88a80d;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      font-size: 1.2rem;
+    }
+
+    nav {
+      grid-area: nav;
+      background: #7f47dd;
+      padding: 1rem;
+      color: #000;
+    }
+
+    main {
+      grid-area: main;
+      background: white;
+      padding: 1rem;
+    }
+
+    aside {
+      grid-area: aside;
+      background: #fbae17;
+      color: #000;
+      padding: 1rem;
+    }
+
+    footer {
+      grid-area: footer;
+      background: grey;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    /* Responsive layout for smaller screens */
+    @media (max-width: 768px) {
+      .container {
+        grid-template-areas:
+          "header"
+          "nav"
+          "main"
+          "aside"
+          "footer";
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>This is the Main Header</header>
+    <nav>This is a nav bar with a list <ul>
+            <li>item 1</li>
+            <li>item 2</li>
+            <li>item 3</li>
+            <li>item 4</li>
+            <li>item 5</li> 
+            </ul> </nav> 
+    
+    <main>
+      <h3>This is a Secondary Header</h3>
+      <p>
+        Vestibulum consectetur sit amet nisi ut consectetur. Praesent efficitur, nibh vitae fringilla scelerisque, 
+        est neque faucibus quam, in iaculis purus libero eget mauris. Curabitur et luctus sapien, ac gravida orci. 
+        Aliquam erat volutpat. In hac habitasse platea dictumst. Aenean commodo, arcu a commodo efficitur, 
+        libero dolor mollis turpis, non posuere orci odio eget enim.
+      </p>
+    </main>
+    <aside>This is an aside</aside>
+    <footer>This is a Footer</footer>
+  </div>
+</body>
+</html>
+
+
